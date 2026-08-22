@@ -53,8 +53,7 @@ from telegram.ext import (
 # روی لپ‌تاپ خودت هم اگه این Variableها رو تنظیم نکرده باشی،
 # مقدار پیش‌فرض (بین کوتیشن‌ها) استفاده می‌شه.
 TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "8842421153:AAHiEi_PJDi1L8rxuikV-k6XsC1KMfOoDQg")
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "AQ.Ab8RN6LUtQs5FjRFb25uT635uLvuR1p3eU_Va62mlKz5NlItUQ
-")
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "AQ.Ab8RN6LUtQs5FjRFb25uT635uLvuR1p3eU_Va62mlKz5NlItUQ")
 
 GEMINI_TEXT_MODEL = "gemini-3.6-flash"
 GEMINI_IMAGE_MODEL = "gemini-2.5-flash-image"
